@@ -1,4 +1,4 @@
-# Generating Paruqet FIles From JSON With the Parquetify Tool
+# Generating Paruqet FIles From JSON With the Parquetify
 
 A simple tool that utilizes the [parquet-java](https://github.com/apache/parquet-java) library to generate Parquet files based on the structure provided from a JSON file.
 
