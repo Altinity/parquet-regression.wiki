@@ -15,7 +15,92 @@ Options determine the overall settings of the file like:
   * compression
   * applying bloom filer on columns
 
-# Datatypes
+## Usage and Examples
+
+Options should be specified as a set of key value pairs inside the JSON file under the "options".
+
+```json
+  "options": {
+    "writerVersion": "1.0",
+    "compression": "snappy",
+    "rowGroupSize": "default",
+    "pageSize": "default",
+    "bloomFilter": "all"
+  }
+```
+
+### Writer Version
+
+#### Writer Version 1.0
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/writer_version_1.json)
+
+```json
+  "options": {
+    "writerVersion": "1.0",
+}
+```
+
+#### Writer Version 2.0
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/writer_version_2.json)
+
+```json
+  "options": {
+    "writerVersion": "2.0",
+}
+
+### Compression
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/example.json)
+
+```json
+  "options": {
+    "compression": "snappy",
+}
+```
+The value for `compression` can be anything from: UNCOMPRESSED, SNAPPY, GZIP, LZO, BROTLI, LZ4, ZSTD.
+
+
+### Row Group Size and Page size
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/example.json)
+
+```json
+  "options": {
+    "rowGroupSize": 256,
+    "pageSize": 1024
+}
+```
+
+### Bloom Filter
+
+Bloom filter can be applied to: `all columns`, 'no columns at all` or on `specific columns`
+
+#### All Columns
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/example.json)
+
+```json
+  "options": {
+    "bloomFilter": "all"
+}
+```
+
+#### Specific Columns
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/example.json)
+
+```json
+  "options": {
+    "bloomFilter": ["id", "id2", "person.name"]
+}
+```
+Here the values for `bloomFilter` is a list of column paths that we want bloom filter to be applied to. Usually for the regular data types the path is just a name of the column like `id`, and for the complex types it depends how deeply the column is nested.
+
+In this example we apply the bloom filter to column `name` that is located under the array of tuples with columns `name` and `age` so the path to name is `person.name`.
+
+# Data types
 
 ## Regular Types
 
