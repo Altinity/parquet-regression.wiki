@@ -76,7 +76,7 @@ The value for `compression` can be anything from: UNCOMPRESSED, SNAPPY, GZIP, LZ
 
 ### Bloom Filter
 
-Bloom filter can be applied to: `all columns`, 'no columns at all` or on `specific columns`
+Bloom filter can be applied to: `all columns`, `no columns at all` or `specific columns`
 
 #### All Columns
 
