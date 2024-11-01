@@ -1,3 +1,20 @@
+# Parquet File Name
+
+File name is determine via the `fileName` field inside the JSON definition.
+
+```json
+  "fileName": "map_example.parquet",
+```
+
+# Options
+
+Options determine the overall settings of the file like:
+  * the size of a row group
+  * the size of a page
+  * version of the parquet writer
+  * compression
+  * applying bloom filer on columns
+
 # Datatypes
 
 ## Regular Types
