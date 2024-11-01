@@ -49,6 +49,7 @@ Options should be specified as a set of key value pairs inside the JSON file und
   "options": {
     "writerVersion": "2.0",
 }
+```
 
 ### Compression
 
