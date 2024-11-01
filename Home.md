@@ -205,13 +205,13 @@ In this example we apply the bloom filter to column `name` that is located under
   }
 ```
 
-#### Int64
+#### UInt64
 
 [Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uint.json)
 
 ```json
   {
-    "name": "int64",
+    "name": "uint64",
     "schemaType": "required",
     "physicalType": "INT64",
     "logicalType": "UINT64",
