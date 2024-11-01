@@ -1,3 +1,5 @@
+# Datatypes
+
 ## Regular Types
 
 ### Integers
@@ -273,7 +275,7 @@
 ```
 #### STRING
 
-[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/json.json)
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/string.json)
 
 ```json
   {
@@ -284,7 +286,42 @@
     "data": ["one", "two", "three", "four", "five"]
   }
 ```
+#### ENUM
 
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/enum.json)
+
+```json
+    {
+      "name": "enum_field",
+      "schemaType": "required",
+      "physicalType": "BINARY",
+      "logicalType": "ENUM",
+      "data": ["a", "b", "c", "d", "e"]
+    }
+```
+
+#### UUID
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uuid.json)
+
+```json
+  {
+    "name": "uuid_field",
+    "schemaType": "required",
+    "physicalType": "FIXED_LEN_BYTE_ARRAY",
+    "logicalType": "UUID",
+    "length": 16,
+    "data": [
+      "550e8400e29b41d4a716446655440000",
+      "550e8400e29b41d4a716446655440001",
+      "550e8400e29b41d4a716446655440002",
+      "550e8400e29b41d4a716446655440003",
+      "550e8400e29b41d4a716446655440004"
+    ]
+  }
+```
+> [!NOTE]
+> Here `length` is the specified length of the `FIXED_LEN_BYTE_ARRAY` which is 16 for the given `uuid` values.
 
 - `name`: Column name.
 - `schemaType`: Specifies whether the column allows null values (`required` means no null values).
@@ -294,7 +331,9 @@
 
 ## Complex Types
 
-You can define nested types as follows:
+### Array
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/array.json)
 
 ```json
 {
@@ -325,8 +364,106 @@ You can define nested types as follows:
   ]
 }
 ```
+### Nested Array
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/nested_array.json)
+
+```json
+    {
+      "name": "attributes",
+      "schemaType": "repeatedGroup",
+      "logicalType": "INT32",
+      "fields": [
+        {
+          "name": "key_value",
+          "schemaType": "repeatedGroup",
+          "fields": [
+            {
+              "name": "key",
+              "schemaType": "required",
+              "physicalType": "BINARY",
+              "logicalType": "STRING"
+            },
+            {
+              "name": "value",
+              "schemaType": "optional",
+              "physicalType": "BINARY",
+              "logicalType": "STRING"
+            }
+          ]
+        }
+      ],
+      "data": [{"key_value": [{"key": "tqwqmcqvqo", "value": "gkqcl"}]}]
+    }
+```
+
+### Tuple
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/tuple.json)
+
+```json
+    {
+      "name": "person",
+      "schemaType": "requiredGroup",
+      "fields": [
+        {
+          "name": "name",
+          "schemaType": "optional",
+          "physicalType": "BINARY",
+          "logicalType": "STRING"
+        },
+        {
+          "name": "age",
+          "schemaType": "required",
+          "physicalType": "INT32"
+        }
+      ],
+      "data": [
+        {
+          "name": "Alice",
+          "age": 30
+        },
+        {
+          "name": "Bob",
+          "age": 25
+        }
+      ]
+    }
+```
+
+#### Nested Tuple
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/nested_tuple.json)
 
 
+```json
+    {
+      "name": "attributes",
+      "schemaType": "optionalGroup",
+      "logicalType": "INT32",
+      "fields": [
+        {
+          "name": "key_value",
+          "schemaType": "requiredGroup",
+          "fields": [
+            {
+              "name": "key",
+              "schemaType": "required",
+              "physicalType": "BINARY",
+              "logicalType": "STRING"
+            },
+            {
+              "name": "value",
+              "schemaType": "optional",
+              "physicalType": "BINARY",
+              "logicalType": "STRING"
+            }
+          ]
+        }
+      ],
+      "data": [{"key_value": [{"key": "tqwqmcqvqo", "value": "gkqcl"}]}]
+    }
+```
 
 - `repeatedGroup`: Defines an array of objects.
 - `requiredGroup` and `optionalGroup`: Define tuple-like structures.
