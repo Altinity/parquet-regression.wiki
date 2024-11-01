@@ -113,6 +113,178 @@
     "data": [1, 2, 3, 4, 5]
   }
 ```
+#### UTF8
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/utf8.json)
+
+```json
+  {
+    "name": "utf8",
+    "schemaType": "required",
+    "physicalType": "BINARY",
+    "logicalType": "UTF8",
+    "data": ["one", "two", "three", "four", "five", "\uD83D\uDCE6"]
+  }
+```
+#### Decimal That Fits Into INT32 Physical Type
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/decimal.json)
+
+```json
+  {
+    "name": "decimal_int32",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "DECIMAL",
+    "precision": 3,
+    "scale": 2,
+    "data": [123, 321, 424]
+  }
+```
+#### Large Decimal That Doesn't Fit Into INT32 Physical Type
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/decimal.json)
+
+```json
+  {
+    "name": "decimal_int64",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "DECIMAL",
+    "precision": 10,
+    "scale": 3,
+    "data": [2147483648, 2147483649, 2147483650]
+  }
+```
+#### Decimal Annotated To BINARY
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/decimal.json)
+
+```json
+  {
+    "name": "decimal_binary",
+    "schemaType": "required",
+    "physicalType": "BINARY",
+    "logicalType": "DECIMAL",
+    "precision": 10,
+    "scale": 3,
+    "data": ["213", "421", "1234"]
+  }
+```
+#### DATE
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/date.json)
+
+```json
+  {
+    "name": "date_field_int32",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "DATE",
+    "data": [18628]
+  }
+```
+#### TIME_MILLIS
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/time.json)
+
+```json
+  {
+    "name": "time_millis_field",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "TIME_MILLIS",
+    "data": [12345678, 23456789, 34567890, 45678901, 56789012]
+  }
+```
+
+#### TIME_MICROS
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/time.json)
+
+```json
+  {
+    "name": "time_micros_field",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "TIME_MICROS",
+    "data": [123456789012, 234567890123, 345678901234, 456789012345, 567890123456]
+  }
+```
+
+#### TIMESTAMP_MICROS
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/time.json)
+
+```json
+  {
+    "name": "timestamp_micros_field",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "TIMESTAMP_MICROS",
+    "data": [1609459200000000, 1609545600000000, 1609632000000000, 1609718400000000, 1609804800000000]
+  }
+```
+
+#### TIMESTAMP_MILLIS
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/time.json)
+
+```json
+  {
+    "name": "timestamp_millis_field",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "TIMESTAMP_MILLIS",
+    "data": [1609459200000, 1609545600000, 1609632000000, 1609718400000, 1609804800000]
+  }
+```
+#### JSON and BSON
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/json.json)
+
+```json
+    {
+      "name": "json_field",
+      "schemaType": "optional",
+      "physicalType": "BINARY",
+      "logicalType": "JSON",
+      "data": [
+        "{\"key1\": \"value1\"}",
+        "{\"key2\": \"value2\"}",
+        "{\"key3\": \"value3\"}",
+        "{\"key4\": \"value4\"}",
+        "{\"key5\": \"value5\"}"
+      ]
+    },
+    {
+      "name": "bson_field",
+      "schemaType": "optional",
+      "physicalType": "BINARY",
+      "logicalType": "BSON",
+      "data": [
+        "{\"key1\": \"value1\"}",
+        "{\"key2\": \"value2\"}",
+        "{\"key3\": \"value3\"}",
+        "{\"key4\": \"value4\"}",
+        "{\"key5\": \"value5\"}"
+      ]
+    }
+```
+#### STRING
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/json.json)
+
+```json
+  {
+    "name": "binary_field",
+    "schemaType": "required",
+    "physicalType": "BINARY",
+    "logicalType": "STRING",
+    "data": ["one", "two", "three", "four", "five"]
+  }
+```
+
 
 - `name`: Column name.
 - `schemaType`: Specifies whether the column allows null values (`required` means no null values).
@@ -153,6 +325,8 @@ You can define nested types as follows:
   ]
 }
 ```
+
+
 
 - `repeatedGroup`: Defines an array of objects.
 - `requiredGroup` and `optionalGroup`: Define tuple-like structures.
