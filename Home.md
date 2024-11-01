@@ -1,26 +1,160 @@
-# Generating Paruqet FIles From JSON With the Parquetify
+## Regular Types
 
-A simple tool that utilizes the [parquet-java](https://github.com/apache/parquet-java) library to generate Parquet files based on the structure provided from a JSON file.
+### Integers
 
-# Features
+#### Int8
 
-**Generating Parquet files with:**
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/int.json)
 
-  * specific physical data types
-  * specific logical data types
-  * specific precision and scale for `DECIMAL`
-  * compressions: `SNAPPY`, `ZSTD` or leaving the file `UNCOMPRESSED`
-  * encodings: `DICTIONARY`, `BYTE_STREAM_SPLIT`, `PLAIN`
-  * bloom filter on a specific column or on all columns including columns inside a group
-  * specifying a writer version: `1.0`, `2.0`
-  * specific row group size
-  * specific page size
+```json
+  {
+    "name": "int8",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "INT8",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
 
-# Missing Functionality
+#### Int16
 
-**Generating Parquet files with:**
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/int.json)
 
-  * encodings: `DELTA_BYTE_ARRAY`, `DELTA_LENGTH_BYTE_ARRAY`, `RLE`, `BIT_PACKED`, `DELTA_BINARY_PACKED`
-  * inserting data into `FLOAT16` columns
-  * encryption on any level
-  * compressionsL `GZIP`, `LZO`, `BROTLI`, `LZ4`
+```json
+  {
+    "name": "int16",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "INT16",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### Int32
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/int.json)
+
+```json
+  {
+    "name": "int32",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "INT32",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### Int64
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/int.json)
+
+```json
+  {
+    "name": "int64",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "INT64",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### UInt8
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uint.json)
+
+```json
+  {
+    "name": "uint8",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "UINT8",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### UInt16
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uint.json)
+
+```json
+  {
+    "name": "uint16",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "UINT16",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### UInt32
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uint.json)
+
+```json
+  {
+    "name": "uint32",
+    "schemaType": "required",
+    "physicalType": "INT32",
+    "logicalType": "UINT32",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+#### Int64
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/uint.json)
+
+```json
+  {
+    "name": "int64",
+    "schemaType": "required",
+    "physicalType": "INT64",
+    "logicalType": "UINT64",
+    "data": [1, 2, 3, 4, 5]
+  }
+```
+
+- `name`: Column name.
+- `schemaType`: Specifies whether the column allows null values (`required` means no null values).
+- `physicalType`: Defines the physical data type.
+- `logicalType`: Defines the logical type for better data interpretation.
+- `data`: An array of values to populate the column.
+
+## Complex Types
+
+You can define nested types as follows:
+
+```json
+{
+  "name": "person",
+  "schemaType": "repeatedGroup",
+  "fields": [
+    {
+      "name": "name",
+      "schemaType": "optional",
+      "physicalType": "BINARY",
+      "logicalType": "STRING"
+    },
+    {
+      "name": "age",
+      "schemaType": "required",
+      "physicalType": "INT32"
+    }
+  ],
+  "data": [
+    {
+      "name": "Alice",
+      "age": 30
+    },
+    {
+      "name": "Bob",
+      "age": 25
+    }
+  ]
+}
+```
+
+- `repeatedGroup`: Defines an array of objects.
+- `requiredGroup` and `optionalGroup`: Define tuple-like structures.
+
+---
