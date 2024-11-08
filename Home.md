@@ -136,7 +136,7 @@ An alternative way to specify configurations is to use the hadoop library and sp
     "parquet.page.size": "1048576"
 }
 ```
-> [!IMPORTANT]
+> [!NOTE]
 > All the possible hadoop configurations are [listed here](https://github.com/apache/parquet-java/blob/master/parquet-hadoop/README.md)
 
 # Data types
