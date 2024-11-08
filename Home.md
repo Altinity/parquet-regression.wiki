@@ -79,7 +79,7 @@ The value for `compression` can be anything from: UNCOMPRESSED, SNAPPY, GZIP, LZ
 ### Row Group Size and Page size
 
 - `rowGroupSize`: Defines the maximum size (in bytes) of each row group when writing data to a Parquet file.
-- `pageSize`:  Defines the size (in bytes) of each page within a column chunk. The default page size is usually 1 MB.
+- `pageSize`:  Defines the size (in bytes) of each page within a column chunk.
 
 > **Row group**: A logical horizontal partitioning of the data into rows. There is no physical structure that is guaranteed for a row group. A row group consists of a column chunk for each column in the dataset.
 > 
@@ -122,6 +122,22 @@ Bloom filter can be applied to: `all columns`, `no columns at all` or `specific 
 Here the values for `bloomFilter` is a list of column paths that we want bloom filter to be applied to. Usually for the regular data types the path is just a name of the column like `id`, and for the complex types it depends how deeply the column is nested.
 
 In this example we apply the bloom filter to column `name` that is located under the array of tuples with columns `name` and `age` so the path to name is `person.name`.
+
+# Hadoop Configurations
+
+An alternative way to specify configurations is to use the hadoop library and specify the configurations from there.
+
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/hadoop_configurations.json)
+
+```json
+  "hadoopConfigs": {
+    "parquet.compression": "UNCOMPRESSED",
+    "parquet.enable.dictionary": "true",
+    "parquet.page.size": "1048576"
+}
+```
+> [!IMPORTANT]
+> All the possible hadoop configurations are [listed here](https://github.com/apache/parquet-java/blob/master/parquet-hadoop/README.md)
 
 # Data types
 
