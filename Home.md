@@ -85,7 +85,7 @@ The value for `compression` can be anything from: UNCOMPRESSED, SNAPPY, GZIP, LZ
 > 
 > **Page**: Column chunks are divided up into pages. A page is conceptually an indivisible unit (in terms of compression and encoding). There can be multiple page types which are interleaved in a column chunk.
 > 
-> _source: https://parquet.apache.org/docs/concepts/_
+> _**source**: https://parquet.apache.org/docs/concepts/_
 
 [Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/example.json)
 
