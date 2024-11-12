@@ -1,5 +1,5 @@
 <p align="left">
-    <img src="https://github.com/user-attachments/assets/1e97270f-7925-4cc2-8791-8d0cc77fe512" alt="No image!" width="150">
+    <img src="https://github.com/user-attachments/assets/1e97270f-7925-4cc2-8791-8d0cc77fe512" alt="No image!" width="100">
 </p>
 
 ---
