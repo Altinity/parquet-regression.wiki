@@ -4,7 +4,9 @@
 
 ---
 
-test_license
+| Versions | [Releases](https://github.com/Altinity/parquet-regression/releases)            |
+|----------|--------------------------------------------------------------------------------|
+| License  | [Apache-2.0](https://github.com/Altinity/parquet-regression/blob/main/LICENSE) |
 
 # Parquet File Name
 
