@@ -16,3 +16,7 @@
 * [Creating-a-File-WIth-String-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-String-Columns)
 * [Creating-a-File-WIth-Enum-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Enum-Columns)
 * [Creating-a-File-WIth-Uuid-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Uuid-Columns)
+* [Creating-a-File-WIth-Array-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Array-Columns)
+* [Creating-a-File-WIth-Nested-Array-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Nested-Array-Columns)
+* [Creating-a-File-WIth-Tuple-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Tuple-Columns)
+* [Creating-a-File-WIth-Nested-Tuple-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Nested-Tuple-Columns)
