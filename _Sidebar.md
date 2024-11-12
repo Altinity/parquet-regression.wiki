@@ -1,2 +1,2 @@
-* [Home.md](Home.md)
-* [Specifying-the-Parquet-File-Name.md](Specifying-the-Parquet-File-Name.md)
+* [Home](Home.md)
+* [Specifying-the-Parquet-File-Name](Specifying-the-Parquet-File-Name.md)
