@@ -1,2 +1,2 @@
-* [Home](Home.md)
-* [Specifying the Parquet File Name](Specifying-the-Parquet-File-Name.md)
+* [Home](https://github.com/Altinity/parquet-regression/wiki)
+* [Specifying the Parquet File Name](https://github.com/Altinity/parquet-regression/wiki/Specifying-the-Parquet-File-Name#parquet-file-name)
