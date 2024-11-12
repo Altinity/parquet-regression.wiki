@@ -1,18 +1,18 @@
 * [Home](https://github.com/Altinity/parquet-regression/wiki)
 * [Specifying the Parquet File Name](https://github.com/Altinity/parquet-regression/wiki/Specifying-the-Parquet-File-Name#parquet-file-name)
-* [Specifying Options of the File]
-* [Choosing File Compression]
-* [Choosing the Writer Version]
-* [Specifying Row And Page Size]
-* [Enabling-the-Bloom-Filter]
-* [Configure With Hadoop]
-* [Creating-a-File-With-Integer-Columns.md](Creating-a-File-With-Integer-Columns)
-* [Creating-a-File-With-Unsigned-Integer-Columns.md](Creating-a-File-With-Unsigned-Integer-Columns.md)
-* [Creating-a-File-With-UTF8-Columns.md](Creating-a-File-With-UTF8-Columns.md)
-* [Creating-a-File-With-Decimal-Columns.md](Creating-a-File-With-Decimal-Columns.md)
-* [Creating-a-File-With-Date-Columns.md](Creating-a-File-With-Date-Columns.md)
-* [Creating-a-File-With-Time-and-Timestamp-Columns.md](Creating-a-File-With-Time-and-Timestamp-Columns.md)
-* [Creating-a-File-With-Json-and-Bson-Columns.md](Creating-a-File-With-Json-and-Bson-Columns.md)
-* [Creating-a-File-WIth-String-Columns.md](Creating-a-File-WIth-String-Columns.md)
-* [Creating-a-File-WIth-Enum-Columns.md](Creating-a-File-WIth-Enum-Columns.md)
-* [Creating-a-File-WIth-Uuid-Columns.md](Creating-a-File-WIth-Uuid-Columns.md)
+* [Specifying Options of the File](https://github.com/Altinity/parquet-regression/wiki/Specifying-Options-of-the-File)
+* [Choosing File Compression](https://github.com/Altinity/parquet-regression/wiki/Choosing-File-Compression)
+* [Choosing the Writer Version](https://github.com/Altinity/parquet-regression/wiki/Choosing-the-Writer-Version)
+* [Specifying Row And Page Size](https://github.com/Altinity/parquet-regression/wiki/Specifying-Row-And-Page-Size)
+* [Enabling the Bloom Filter](https://github.com/Altinity/parquet-regression/wiki/Enabling-the-Bloom-Filter)
+* [Configure With Hadoop](https://github.com/Altinity/parquet-regression/wiki/Configure-With-Hadoop)
+* [Creating-a-File-With-Integer-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Integer-Columns)
+* [Creating-a-File-With-Unsigned-Integer-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Unsigned-Integer-Columns)
+* [Creating-a-File-With-UTF8-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-UTF8-Columns)
+* [Creating-a-File-With-Decimal-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Decimal-Columns)
+* [Creating-a-File-With-Date-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Date-Columns)
+* [Creating-a-File-With-Time-and-Timestamp-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Time-and-Timestamp-Columns)
+* [Creating-a-File-With-Json-and-Bson-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Json-and-Bson-Columns)
+* [Creating-a-File-WIth-String-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-String-Columns)
+* [Creating-a-File-WIth-Enum-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Enum-Columns)
+* [Creating-a-File-WIth-Uuid-Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-WIth-Uuid-Columns)
