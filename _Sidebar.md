@@ -20,3 +20,4 @@
 * [Creating a File with Nested Array Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Nested-Array-Columns)
 * [Creating a File with Tuple Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Tuple-Columns)
 * [Creating a File with Nested Tuple Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Nested-Tuple-Columns)
+* [Schema Types](https://github.com/Altinity/parquet-regression/wiki/Schema-Types)
