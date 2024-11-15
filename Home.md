@@ -27,7 +27,6 @@
 
 ## 📚 Table of Contents
 
-* [Home](https://github.com/Altinity/parquet-regression/wiki)
 * [Specifying the Parquet File Name](https://github.com/Altinity/parquet-regression/wiki/Specifying-the-Parquet-File-Name#parquet-file-name)
 * [Specifying Options of the File](https://github.com/Altinity/parquet-regression/wiki/Specifying-Options-of-the-File)
 * [Choosing File Compression](https://github.com/Altinity/parquet-regression/wiki/Choosing-File-Compression)
