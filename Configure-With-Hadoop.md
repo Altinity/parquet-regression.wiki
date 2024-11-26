@@ -5,10 +5,11 @@ An alternative way to specify configurations is to use the hadoop library and sp
 [Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/hadoop_configurations.json)
 
 ```json
-  "hadoopConfigs": {
-    "parquet.compression": "UNCOMPRESSED",
-    "parquet.enable.dictionary": "true",
-    "parquet.page.size": "1048576"
+  "hadoop": {
+"options": {
+"parquet.compression": "UNCOMPRESSED",
+"parquet.enable.dictionary": "true",
+"parquet.page.size": "1048576"
 }
 ```
 
