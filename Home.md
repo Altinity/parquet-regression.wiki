@@ -49,5 +49,5 @@
 * [Tuple Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Tuple-Columns)
 * [Nested Tuple Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Nested-Tuple-Columns)
 * [Schema Types](https://github.com/Altinity/parquet-regression/wiki/Schema-Types)
-* [Schema Types](https://github.com/Altinity/parquet-regression/wiki/How-Encodings-Work)
+* [How Encodings Work](https://github.com/Altinity/parquet-regression/wiki/How-Encodings-Work)
 ---
