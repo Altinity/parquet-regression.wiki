@@ -22,3 +22,5 @@
 * [Nested Tuple Columns](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Nested-Tuple-Columns)
 * [Schema Types](https://github.com/Altinity/parquet-regression/wiki/Schema-Types)
 * [Schema Types](https://github.com/Altinity/parquet-regression/wiki/How-Encodings-Work)
+* [Float16 Column](https://github.com/Altinity/parquet-regression/wiki/Creating-a-File-With-Float-16)
+* [File Encryption](https://github.com/Altinity/parquet-regression/wiki/Creating-Encrypted-File)
