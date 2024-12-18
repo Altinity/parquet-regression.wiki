@@ -6,6 +6,8 @@ This functionality allows you to add extra metadata entries to the footer of a P
 
 ### How to Use
 
+[Full example here](https://github.com/Altinity/parquet-regression/blob/main/parquetify/src/schema-example/json/extra_metadata_entries.json)
+
 **Example:**
    ```json
    {
