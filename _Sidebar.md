@@ -24,5 +24,5 @@
 * [Schema Types](https://github.com/Altinity/parquet-regression/wiki/Schema-Types)
 * [Encodings](https://github.com/Altinity/parquet-regression/wiki/How-Encodings-Work)
 * [File Encryption](https://github.com/Altinity/parquet-regression/wiki/Creating-Encrypted-File)
-* [Extra-Metadata-Entries.md](https://github.com/Altinity/parquet-regression/wiki/Extra-Metadata-Entries)
+* [Extra Metadata Entries](https://github.com/Altinity/parquet-regression/wiki/Extra-Metadata-Entries)
 
